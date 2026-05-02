@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #111, #222);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+}
+
+/* MARCO TIPO IPHONE */
+.iphone-frame {
+    width: 390px;
+    max-width: 100%;
+    min-height: 844px;
+    background: #000;
+    border: 8px solid #333;
+    border-radius: 40px;
+    overflow-y: auto;
+    box-shadow: 0 0 30px rgba(255, 84, 0, 0.4);
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(to right, #d62828, #ff5400);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+/* MENÚ */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #111;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+main {
+    padding: 15px;
+}
+
+.principal,
+.extra,
+.tarjeta,
+.actividad {
+    background: #1a1a1a;
+    margin-bottom: 15px;
+    padding: 18px;
+    border-radius: 15px;
+    border: 2px solid #ff5400;
+}
+
+/* LISTA */
+.extra ul {
+    padding-left: 20px;
+}
+
+/* TARJETAS */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background: linear-gradient(to right, #d62828, #ff5400);
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    font-size: 14px;
+}
